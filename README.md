@@ -1,36 +1,35 @@
-#Dynamic Count Regression with Missing Responses
+# Dynamic Count Regression with Missing Responses
 
-This repository contains R codes for estimating dynamic Poisson and Negative Binomial regression models with missing responses using the SAEM algorithm and Gibbs sampling.
+This repository contains R codes for estimating dynamic Poisson and Negative Binomial regression models with missing responses using the **Stochastic Approximation Expectation-Maximization (SAEM) algorithm** and **Gibbs sampling**.
 
-Repository Structure
+## Repository Structure
 
-FINALDATA.csv- Contains the Agricultural dataset containing observations on Tomato Leaf Curl Disease (TLC) incidence and associated meteorological variables.
+- **`FINALDATA.csv`** – Agricultural dataset containing observations on Tomato Leaf Curl Disease (TLC) incidence and associated meteorological variables.
+- **`Real_Data_Analysis/`** – Scripts for real-data analysis and visualization.
+- **`Simulation_Study/`** – Scripts for simulation studies and visualization.
 
-Real_Data_Analysis/ – Real-data analysis and plotting scripts.
+## Simulation Settings
 
-Simulation_Study/ – Simulation and plotting scripts for both models.
+- Sample sizes: 100, 300, 500, and 1000
+- Missing rates: 5%, 10%, and 20%
+- Monte Carlo replications: 100
 
-Simulation Settings
+## Requirements
 
-Sample sizes: 100, 300, 500, 1000
+Install R and the required packages:
 
-Missing rates: 5%, 10%, 20%
+```r
+install.packages(c(
+  "ggplot2", "MASS", "dplyr", "tidyr",
+  "patchwork", "data.table", "readr", "scales"
+))
+```
 
-Monte Carlo replications: 100
+## How to Run
 
-Requirements
+1. Clone or download this repository.
+2. Install the required R packages.
+3. Run the relevant analysis script.
+4. Run the corresponding plotting script to generate figures and results.
 
-R and the required packages:
-
-install.packages(c("ggplot2", "MASS", "dplyr", "tidyr",
-                   "patchwork", "data.table", "readr", "scales"))
-
-How to Run
-
-Download the repository.
-
-Install the required packages.
-
-Run the relevant analysis script.
-
-Run the corresponding plotting script.
+**Note:** Set the working directory to the repository location before running the scripts.
